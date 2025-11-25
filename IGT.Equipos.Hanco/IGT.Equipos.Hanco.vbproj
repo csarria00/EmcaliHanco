@@ -1,0 +1,483 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D50692AF-8650-4535-92EB-C1A968D174B1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>IGT.Equipos.Hanco.My.MyApplication</StartupObject>
+    <RootNamespace>IGT.Equipos.Hanco</RootNamespace>
+    <AssemblyName>IGT.Equipos.Hanco</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>IGT.Equipos.Hanco.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>IGT.Equipos.Hanco.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>favicon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="IGT.Equipos.Core">
+      <HintPath>..\IGTEquipos.Core\bin\Debug\IGT.Equipos.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IO.RecyclableMemoryStream, Version=3.0.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IO.RecyclableMemoryStream.3.0.1\lib\netstandard2.0\Microsoft.IO.RecyclableMemoryStream.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data, Version=8.0.28.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\IGTEquipos.Core\bin\Debug\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Annotations, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ComponentModel.Annotations.5.0.0\lib\net461\System.ComponentModel.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security" />
+    <Reference Include="System.Security.Cryptography.Xml, Version=8.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Xml.8.0.2\lib\net462\System.Security.Cryptography.Xml.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="00 - Login\AuthService.vb" />
+    <Compile Include="00 - Login\SessionManager.vb" />
+    <Compile Include="00 - Login\UserSession.vb" />
+    <Compile Include="02-Gráficas\ChartContentView.TimeSeries.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01-Hanco\HancoContentView.Designer.vb">
+      <DependentUpon>HancoContentView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="01-Hanco\HancoContentView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="01-Hanco\HancoMapping.vb" />
+    <Compile Include="01-Hanco\HancoSamplesStore.vb" />
+    <Compile Include="01-Hanco\Simulator\HancoDomain.vb" />
+    <Compile Include="01-Hanco\Simulator\HancoDataProcessor.vb" />
+    <Compile Include="01-Hanco\Simulator\HancoSimulator.vb" />
+    <Compile Include="02-Gráficas\ChartContentView.Designer.vb">
+      <DependentUpon>ChartContentView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="02-Gráficas\ChartContentView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05-Elementos\BotasFormView.designer.vb">
+      <DependentUpon>BotasFormView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="05-Elementos\BotasFormView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05-Elementos\CobertoresFormView.designer.vb">
+      <DependentUpon>CobertoresFormView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="05-Elementos\CobertoresFormView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05-Elementos\EPPModel.vb" />
+    <Compile Include="05-Elementos\MantasFormView.designer.vb">
+      <DependentUpon>MantasFormView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="05-Elementos\MantasFormView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05-Elementos\AtributoFormView.Designer.vb">
+      <DependentUpon>AtributoFormView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="05-Elementos\AtributoFormView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="06-Solicitudes\SolicitudesFormView.Designer.vb">
+      <DependentUpon>SolicitudesFormView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="06-Solicitudes\SolicitudesFormView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="06-Solicitudes\SolicitudesContentView.Designer.vb">
+      <DependentUpon>SolicitudesContentView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="06-Solicitudes\SolicitudesContentView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="06-Solicitudes\SolicitudesInformesModel.vb" />
+    <Compile Include="06-Solicitudes\SolicitudesModel.vb" />
+    <Compile Include="07-Ensayos\EnsayoFinalizacionManager.vb" />
+    <Compile Include="07-Ensayos\EnsayosInformeView.Designer.vb">
+      <DependentUpon>EnsayosInformeView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="07-Ensayos\EnsayosInformeView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="07-Ensayos\EnsayosInformeModel.vb" />
+    <Compile Include="07-Ensayos\EnsayosResultadoView.Designer.vb">
+      <DependentUpon>EnsayosResultadoView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="07-Ensayos\EnsayosResultadoView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="07-Ensayos\EnsayosFormView.designer.vb">
+      <DependentUpon>EnsayosFormView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="07-Ensayos\EnsayosFormView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="07-Ensayos\EnsayosContentView.Designer.vb">
+      <DependentUpon>EnsayosContentView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="07-Ensayos\EnsayosContentView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="07-Ensayos\EnsayosModel.vb" />
+    <Compile Include="05-Elementos\GuantesFormView.designer.vb">
+      <DependentUpon>GuantesFormView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="05-Elementos\GuantesFormView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03-Empresas\EmpresaFormView.designer.vb">
+      <DependentUpon>EmpresaFormView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="03-Empresas\EmpresaFormView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="00 - Login\LoginView.Designer.vb">
+      <DependentUpon>LoginView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="00 - Login\LoginView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="04-Personas\PersonaFormView.Designer.vb">
+      <DependentUpon>PersonaFormView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="04-Personas\PersonaFormView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="07-Ensayos\IncertidumbresModel.vb" />
+    <Compile Include="09-Informes\InformesModel.vb" />
+    <Compile Include="09-Informes\InformesContentView.Designer.vb">
+      <DependentUpon>InformesContentView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="09-Informes\InformesContentView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="11-Usuarios\UsuariosFormView.designer.vb">
+      <DependentUpon>UsuariosFormView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="11-Usuarios\UsuariosFormView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="13-Consultas\ConsultaModel.vb" />
+    <Compile Include="13-Consultas\ConsultasContentView.Designer.vb">
+      <DependentUpon>ConsultasContentView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="13-Consultas\ConsultasContentView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="10-Sensores\SensoresModel.vb" />
+    <Compile Include="10-Sensores\SensoresContentView.Designer.vb">
+      <DependentUpon>SensoresContentView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="10-Sensores\SensoresContentView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Helpers\EppDataMigrator.vb" />
+    <Compile Include="Helpers\GeneradorDeInformes.vb" />
+    <Compile Include="Helpers\WaitCursor.vb" />
+    <Compile Include="USB\SiUSBXp\SiUSBController.vb" />
+    <Compile Include="Logger\Logger.vb" />
+    <Compile Include="Logger\LogModel.vb" />
+    <Compile Include="notify\Notify.Designer.vb">
+      <DependentUpon>Notify.vb</DependentUpon>
+    </Compile>
+    <Compile Include="notify\Notify.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="routes\AppPaths.vb" />
+    <Compile Include="routes\PathsConfig.vb" />
+    <Compile Include="routes\Routes.vb" />
+    <Compile Include="routes\RoutesView.Designer.vb">
+      <DependentUpon>RoutesView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="routes\RoutesView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Database\IDatabase.vb" />
+    <Compile Include="Database\mysql\DatabaseMySQL.vb" />
+    <Compile Include="Main.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main.Designer.vb">
+      <DependentUpon>Main.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="05-Elementos\EPPContentView.Designer.vb">
+      <DependentUpon>EPPContentView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="05-Elementos\EPPContentView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03-Empresas\EmpresasContentView.Designer.vb">
+      <DependentUpon>EmpresasContentView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="03-Empresas\EmpresasContentView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03-Empresas\EmpresasModel.vb" />
+    <Compile Include="04-Personas\PersonasContentView.Designer.vb">
+      <DependentUpon>PersonasContentView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="04-Personas\PersonasContentView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="04-Personas\PersonasModel.vb" />
+    <Compile Include="11-Usuarios\UsuariosContentView.Designer.vb">
+      <DependentUpon>UsuariosContentView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="11-Usuarios\UsuariosContentView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="11-Usuarios\UsuariosModel.vb" />
+    <Compile Include="reportes\excel\ExcelModel.vb" />
+    <Compile Include="reportes\excel\ExcelPresenter.vb" />
+    <Compile Include="12-Normativa\NormasContentView.Designer.vb">
+      <DependentUpon>NormasContentView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="12-Normativa\NormasContentView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="12-Normativa\NormasModel.vb" />
+    <Compile Include="Utils\Logger.vb" />
+    <Compile Include="Xampp\XamppManager.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="01-Hanco\HancoContentView.resx">
+      <DependentUpon>HancoContentView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02-Gráficas\ChartContentView.resx">
+      <DependentUpon>ChartContentView.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05-Elementos\BotasFormView.resx">
+      <DependentUpon>BotasFormView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05-Elementos\CobertoresFormView.resx">
+      <DependentUpon>CobertoresFormView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05-Elementos\MantasFormView.resx">
+      <DependentUpon>MantasFormView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05-Elementos\AtributoFormView.resx">
+      <DependentUpon>AtributoFormView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="06-Solicitudes\SolicitudesFormView.resx">
+      <DependentUpon>SolicitudesFormView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="06-Solicitudes\SolicitudesContentView.resx">
+      <DependentUpon>SolicitudesContentView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="07-Ensayos\EnsayosInformeView.resx">
+      <DependentUpon>EnsayosInformeView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="07-Ensayos\EnsayosResultadoView.resx">
+      <DependentUpon>EnsayosResultadoView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="07-Ensayos\EnsayosFormView.resx">
+      <DependentUpon>EnsayosFormView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="07-Ensayos\EnsayosContentView.resx">
+      <DependentUpon>EnsayosContentView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05-Elementos\GuantesFormView.resx">
+      <DependentUpon>GuantesFormView.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03-Empresas\EmpresaFormView.resx">
+      <DependentUpon>EmpresaFormView.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="00 - Login\LoginView.resx">
+      <DependentUpon>LoginView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="04-Personas\PersonaFormView.resx">
+      <DependentUpon>PersonaFormView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09-Informes\InformesContentView.resx">
+      <DependentUpon>InformesContentView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="11-Usuarios\UsuariosFormView.resx">
+      <DependentUpon>UsuariosFormView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="10-Sensores\SensoresContentView.resx">
+      <DependentUpon>SensoresContentView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="13-Consultas\ConsultasContentView.resx">
+      <DependentUpon>ConsultasContentView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="notify\Notify.resx">
+      <DependentUpon>Notify.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="routes\RoutesView.resx">
+      <DependentUpon>RoutesView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Main.resx">
+      <DependentUpon>Main.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05-Elementos\EPPContentView.resx">
+      <DependentUpon>EPPContentView.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03-Empresas\EmpresasContentView.resx">
+      <DependentUpon>EmpresasContentView.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="04-Personas\PersonasContentView.resx">
+      <DependentUpon>PersonasContentView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="11-Usuarios\UsuariosContentView.resx">
+      <DependentUpon>UsuariosContentView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="12-Normativa\NormasContentView.resx">
+      <DependentUpon>NormasContentView.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="13-Consultas\221006 40 Informes a Entregar a EMCALI por IGT.xlsx" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Database\db_hancoeppmodel_app__pc_emcali__export.sql" />
+    <Content Include="favicon.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Docs\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>9</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>

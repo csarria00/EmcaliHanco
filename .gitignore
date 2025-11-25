@@ -1,0 +1,12 @@
+﻿# Ignorar binarios VS
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+*.user
+*.suo
+*.vs/
+packages/

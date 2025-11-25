@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32630.192
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "IGT.Equipos.Core", "IGTEquipos.Core\IGT.Equipos.Core.vbproj", "{C437632C-0D64-4ED4-AC69-C48A63696AB2}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "IGT.Equipos.Hanco", "IGT.Equipos.Hanco\IGT.Equipos.Hanco.vbproj", "{D50692AF-8650-4535-92EB-C1A968D174B1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C437632C-0D64-4ED4-AC69-C48A63696AB2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C437632C-0D64-4ED4-AC69-C48A63696AB2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C437632C-0D64-4ED4-AC69-C48A63696AB2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C437632C-0D64-4ED4-AC69-C48A63696AB2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D50692AF-8650-4535-92EB-C1A968D174B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D50692AF-8650-4535-92EB-C1A968D174B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D50692AF-8650-4535-92EB-C1A968D174B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D50692AF-8650-4535-92EB-C1A968D174B1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3A7A50B7-E0F7-4FA5-A1AC-5769994F6069}
+	EndGlobalSection
+EndGlobal
